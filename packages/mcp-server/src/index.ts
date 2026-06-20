@@ -329,7 +329,7 @@ export async function startTradeBlocksMcp(
   // Used by HTTP transport which needs fresh instances per request (stateless mode)
   const createServer = (): McpServer => {
     const server = new McpServer(
-      { name: "tradeblocks-mcp", version: "2.0.0" },
+      { name: "tradeblocks-mcp", version: "3.0.0" },
       {
         capabilities: { tools: {} },
         instructions: "Call list_blocks first to discover available block IDs. All other block tools require a blockId returned by list_blocks. For SQL queries, call describe_database first to discover block_ids and column names, then filter trades with WHERE block_id = '...'.",
